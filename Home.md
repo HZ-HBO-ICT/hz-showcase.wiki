@@ -26,3 +26,4 @@ Bij deze applicatie hebben we gebruik gemaakt van php en laravel en is de databa
 
 # Het wireflow waar we gebruik van hebben maakt:
 [figma wireflow](https://www.figma.com/file/4OaCg7FiXaJjkvckXzown4/Showcase-prototype?node-id=0%3A1)
+![Picture](https://cdn.discordapp.com/attachments/714481726629609482/806241701352964146/wireflow_Showcase.PNG)
