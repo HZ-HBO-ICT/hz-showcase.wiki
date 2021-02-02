@@ -34,6 +34,6 @@ The details page is an extra function in RequestController, that scoops up the I
 ![Picture](https://cdn.discordapp.com/attachments/714481726629609482/806241701352964146/wireflow_Showcase.PNG)
 
 ## CAUTION
-
+On Airtable, attachments MUST have something in them, otherwise the app doesn't have anything to pull and will give errors! So make sure tags and photo's have something in them.
 
 For further questions, contact Martin de Smit, Amber de Gronckel or Loek van der Linde on Teams.
