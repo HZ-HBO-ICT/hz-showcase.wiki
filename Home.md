@@ -25,10 +25,12 @@ For development your gonna need your own API key, once you've been added to the 
 
 
 ## How does the app actually work?
+The app makes a HTTP request based on your API key (it does this in RequestController), which contains all the information you need. This whole HTTP request is directly copied from the Airtable documentation. You can then simply call the right path with $response and tada, the information shows up on your page.
 
+The details page is an extra function in RequestController, that scoops up the ID and makes a path called /details/ID. This whole function is based on this laracasts episode: https://laracasts.com/series/laravel-6-from-scratch/episodes/19
 
 # Corresponding prototype / wireframes:
-[figma wireflow](https://www.figma.com/file/4OaCg7FiXaJjkvckXzown4/Showcase-prototype?node-id=0%3A1)
+[Figma wireflow](https://www.figma.com/file/4OaCg7FiXaJjkvckXzown4/Showcase-prototype?node-id=0%3A1)
 ![Picture](https://cdn.discordapp.com/attachments/714481726629609482/806241701352964146/wireflow_Showcase.PNG)
 
 
