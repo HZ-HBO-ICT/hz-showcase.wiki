@@ -21,12 +21,15 @@ For development your gonna need your own API key, once you've been added to the 
 - Laravel Agent: https://github.com/jenssegers/agent
 - OwlCarousel: https://owlcarousel2.github.io/OwlCarousel2/
 - Bootstrap: https://getbootstrap.com/
-- Airtable, this is mostly their own wiki and isn't really installed, we just made a Controller that handles the requests based on the API.
+- Airtable, this is mostly their own wiki and isn't really installed, we just made a Controller that handles the requests based on the API. https://airtable.com/
 
 
-## Uitleg over de applicatie
-Bij deze applicatie hebben we gebruik gemaakt van php en laravel en is de database connectie met airtable. Binnen airtable kun je een form in een linkje doorsturen waardoor deze kan worden ingevuld en een project aan de database kan worden toegevoegd. Zodra er een project word toegevoed in airtable word deze ook op de pagina weergegeven. 
+## How does the app actually work?
 
-# Het wireflow waar we gebruik van hebben maakt:
+
+# Corresponding prototype / wireframes:
 [figma wireflow](https://www.figma.com/file/4OaCg7FiXaJjkvckXzown4/Showcase-prototype?node-id=0%3A1)
 ![Picture](https://cdn.discordapp.com/attachments/714481726629609482/806241701352964146/wireflow_Showcase.PNG)
+
+
+For further questions, contact Martin de Smit, Amber de Gronckel or Loek van der Linde on Teams.
