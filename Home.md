@@ -1,24 +1,27 @@
 Welcome to the hz-showcase wiki!
 
-## Relevante accounts
-De accounts die nodig zijn:
+## Accounts needed
+
 * Github account
 * Airtable account
 * Figma account
 
 ## API Keys
-De api key is terug te vinden via de volgende route als je op de view van je table bent:
-account -> account -> and than you can generate a API Key
+For development your gonna need your own API key, once you've been added to the airtable you can simply generate it on your account page under "<> API".
+
 
 ## Benodigde software:
-- code verwerker (die php ondersteund)
-- xampp
+- A code editor that can actually make something of PHP, I used PHPstorm
+- XAMPP, this install PHP on your machine
+- Composer
 
-## Bekende issues of dingen die nog moeten
-Dit is terug te vinden in de projects, waar de issues zijn verwerkt
+## Issues and assignments can be found back under "projects" and "issues"
 
-## Eventuele adviezen
-...
+## Software we have used and have been installed into Laravel:
+- Laravel Agent: https://github.com/jenssegers/agent
+- OwlCarousel: https://owlcarousel2.github.io/OwlCarousel2/
+- Bootstrap: https://getbootstrap.com/
+- Airtable, this is mostly their own wiki and isn't really installed, we just made a Controller that handles the requests based on the API.
 
 
 ## Uitleg over de applicatie
