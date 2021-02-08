@@ -21,7 +21,7 @@ For development your gonna need your own API key, once you've been added to the 
 - Laravel Agent: https://github.com/jenssegers/agent
 - OwlCarousel: https://owlcarousel2.github.io/OwlCarousel2/
 - Bootstrap: https://getbootstrap.com/
-- Airtable, this is mostly their own wiki and isn't really installed, we just made a Controller that handles the requests based on the API. https://airtable.com/
+- Airtable, this is mostly their own wiki and isn't really installed, we just made a Controller that handles the requests based on their API. https://airtable.com/
 
 
 ## How does the app actually work?
