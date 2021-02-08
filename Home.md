@@ -12,7 +12,7 @@ For development your gonna need your own API key, once you've been added to the 
 
 ## Benodigde software:
 - A code editor that can actually make something of PHP, I used PHPstorm
-- XAMPP, this install PHP on your machine
+- XAMPP, this installs PHP on your machine
 - Composer
 
 ## Issues and assignments can be found back under "projects" and "issues"
